@@ -18,9 +18,9 @@ cd "$(dirname "$0")/.."
 # renovate: datasource=pypi depName=build
 BUILD_VERSION=1.6.1
 # renovate: datasource=pypi depName=pytest
-PYTEST_VERSION=9.1.1
+PYTEST_VERSION=9.2.0
 # renovate: datasource=pypi depName=coverage
-COVERAGE_VERSION=7.13.1
+COVERAGE_VERSION=7.18.1
 
 venv=$(mktemp -d)
 trap 'rm -rf "$venv"' EXIT

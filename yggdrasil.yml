@@ -9,9 +9,9 @@
 
 checks:
   lint: # ruff check, with the rules pyproject.toml selects, pinned in ci/lint.sh
-    image: python:3.13.17-bookworm@sha256:a3799099b64fd333f262768c7a64733f6e4edb7bc569813710a100214bdcf278
+    image: python:3.15.3-bookworm@sha256:24821a1f4b9c4e486aa3f4229dee2c509587aa71e52141ed8bb7aca96f83ab14
     run: ci/lint.sh
 
   build: # the sdist and wheel (python -m build), installed and started once; no tests (ci/build.sh says why)
-    image: python:3.13.17-bookworm@sha256:a3799099b64fd333f262768c7a64733f6e4edb7bc569813710a100214bdcf278
+    image: python:3.15.3-bookworm@sha256:24821a1f4b9c4e486aa3f4229dee2c509587aa71e52141ed8bb7aca96f83ab14
     run: ci/build.sh
