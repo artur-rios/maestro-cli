@@ -13,7 +13,7 @@ set -eu
 cd "$(dirname "$0")/.."
 
 # renovate: datasource=pypi depName=ruff
-RUFF_VERSION=0.17.4
+RUFF_VERSION=0.17.8
 
 venv=$(mktemp -d)
 trap 'rm -rf "$venv"' EXIT
